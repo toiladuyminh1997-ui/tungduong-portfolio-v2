@@ -1,0 +1,45 @@
+// ===== EDIT CONTENT HERE / SỬA NỘI DUNG Ở ĐÂY =====
+export const ME={
+  name:'Tùng Dương',email:'xiaoduong141101@gmail.com',phone:'0985 142 418',tel:'+84985142418',
+  place:['Vietnam','GMT +7'],
+  socials:[] // e.g. ['Behance','https://www.behance.net/...'] - only shown when filled in
+};
+// tags • title • cover • text • images • model (3D viewer) • video
+export const WORK=[
+ {id:'moire-atelier',title:'Moiré Atelier',tags:['branding','logo','art direction'],cover:'a11j.webp',pos:'50% 62%',
+  text:'A mark made of interference. Two families of waves meet, cross and form an eye. The identity carries that one idea through logo, colour, print and space.',
+  imgs:['a09p.webp','a15j.webp','a37j.webp','a42j.webp','a80j.webp']},
+ {id:'street-rabbit',title:'Street Rabbit',tags:['character','3d','look development'],cover:'rabbit_cover.jpg',model:'rabbit',bg:'#a9c4c5',
+  text:'An art toy with a balaclava, fanged goggles and too many zippers. Every garment is its own piece, ready to be rigged and moved.',
+  imgs:['rabbit_full.jpg','rabbit_close.jpg','rabbit_side.jpg']},
+ {id:'moire-expansion',title:'Moiré Expansion',tags:['retail','space','branding'],cover:'a26p.webp',
+  text:'The sub-brand gets a store of its own: an hourglass at the centre, characters standing guard, chrome and stone everywhere else.',
+  imgs:['a27p.webp','a24pc.webp','a45j.webp']},
+ {id:'wasteland-crow',title:'Wasteland Crow',tags:['character','3d','look development'],cover:'crow_cover.jpg',model:'crow',bg:'#16282e',
+  text:'A carved skull mask, leather held together by straps, and boots that have walked too far.',
+  imgs:['crow_full.jpg','crow_close.jpg','crow_side.jpg']},
+ {id:'phenakistoscope',title:'Phenakistoscope',tags:['animation','illustration','motion'],cover:'../media/phenakistoscope.jpg',video:'phenakistoscope.mp4',
+  text:'A nineteenth-century animation toy, rebuilt frame by frame. Twelve steps of thirty degrees, and the disc comes alive.',
+  imgs:[]},
+ {id:'object-series',title:'Object Series',tags:['3d','product','furniture'],cover:'a57j.webp',
+  text:'Chrome that behaves like water. A family of chairs, stands and vessels grown from ripples, bones and tentacles.',
+  imgs:['a56j.webp','a58j.webp','a49j.webp','a55j.webp','a51j.webp','a54j.webp']},
+ {id:'wasteland-rabbit',title:'Wasteland Rabbit',tags:['character','3d','look development'],cover:'wasteland_cover.jpg',model:'wasteland',bg:'#2f4a52',
+  text:'One ear up, one ear bent. Torn layers, wrapped legs and a pair of braids for a rabbit that outlived the city.',
+  imgs:['wasteland_full.jpg','wasteland_close.jpg','wasteland_side.jpg']},
+ {id:'headquarters',title:'Moiré Headquarters',tags:['space','interior','signage'],cover:'a36j.webp',pos:'50% 55%',
+  text:'A studio you can walk into: a curved reception, a round table under a ring of light and walls that ripple.',
+  imgs:['a05p.webp','a02p.webp','a32j.webp','a35j.webp','a50j.webp']},
+ {id:'gift-boxes',title:'Gift & Packaging',tags:['packaging','print'],cover:'a19p.webp',
+  text:'Embossed lids, magnetic closures and one quiet eye on every box.',
+  imgs:['a18p.webp','a20p.webp','a25p.webp','a40j.webp']},
+ {id:'poster-series',title:'Poster Series',tags:['graphic design','print'],cover:'a47j.webp',pos:'50% 45%',
+  text:'Type, X-ray and water. A set of posters that lets the image interfere with the message.',
+  imgs:['a44j.webp','a48j.webp','a28j.webp','a05j.webp','a76j.webp']},
+ {id:'apparel',title:'Apparel & Carry',tags:['merchandise','fashion'],cover:'a22p.webp',pos:'50% 25%',
+  text:'Washed greys and deep petrol. Uniforms, bags and hardware made to be used, not displayed.',
+  imgs:['a23p.webp','a13p.webp','a17p.webp']},
+ {id:'digital',title:'Digital System',tags:['web','ui','motion'],cover:'a12p.webp',
+  text:'The identity on glass: site, tablet and phone layouts that share one grid and one moving texture.',
+  imgs:['a11p.webp','a24j.webp','a03j.webp','a43j.webp']}
+];
